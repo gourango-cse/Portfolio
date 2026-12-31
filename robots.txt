@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gourango-cse.github.io/myresume/sitemap.xml
